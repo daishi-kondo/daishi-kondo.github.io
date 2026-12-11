@@ -71,11 +71,11 @@ pager: false
 * **D. Kondo**, A. Fujimoto, Y. Hirota, H. Tode, and K. Murakami, ''P2P Live Streaming Distribution System with Fast Content Switching and Category-Based Recommendation Function,'' in *Proc. 2012 Seventh International Conference on P2P, Parallel, Grid, Cloud and Internet Computing*, 2012, pp. 345--350.
 
 ### <u>国内会議</u>
-* 越澤 健, **近藤 大嗣**, 戸出 英樹, ''［奨励講演］オープンリゾルバおよびRIPE Atlasプローブが利用するローカルリゾルバにおけるDNSキャッシュポイズニング対抗策の普及状況調査,'' 信学技報, vol. 126, no. 294, NS2026-159, pp. 19--26, 2026年12月.
+* 越澤 健, **近藤 大嗣**, 戸出 英樹, ''オープンリゾルバおよびRIPE Atlasプローブが利用するローカルリゾルバにおけるDNSキャッシュポイズニング対抗策の普及状況調査 (Encouragement Talk),'' 信学技報, vol. 126, no. 294, NS2026-159, pp. 19--26, 2026年12月.
 
 * 関 勇弥, Nicolas Schnepf, 赤川 宙, **近藤 大嗣**, 戸出 英樹, ''エッジコンピューティングにおけるサーバ選択法の通信遅延・資源利用特性評価,'' 信学技報, vol. 126, no. 294, NS2026-164, pp. 51--56, 2026年12月.
 
-* **近藤 大嗣**, 澁谷 遊野, 山口 利恵, 石原 知洋, 関谷 勇司, 中田 登志之, 浅見 徹, ''［招待講演］メールセキュリティ対策の普及実態と課題,'' 信学技報, vol. 126, no. 294, NS2026-173, p. 93, 2026年12月.
+* **近藤 大嗣**, 澁谷 遊野, 山口 利恵, 石原 知洋, 関谷 勇司, 中田 登志之, 浅見 徹, ''メールセキュリティ対策の普及実態と課題 (Invited Talk),'' 信学技報, vol. 126, no. 294, NS2026-173, p. 93, 2026年12月.
 
 * プロイエット スタロン ジョナタン, 明石 邦夫, **近藤 大嗣**, 戸出 英樹, ''SRv6を用いた既存IPネットワークへのICN機能導入の一検討,'' 電子情報通信学会ICN研究会, 2026年12月.
 
